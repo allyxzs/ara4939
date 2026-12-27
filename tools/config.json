@@ -1,0 +1,33 @@
+{
+ "n": 4939,
+ "name": "Functional Ceramics Curator",
+ "function": "functional ceramics curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#9bf6ff",
+ "layout": "blueprint",
+ "port": 49390,
+ "defaults": [
+  44.0,
+  11.0,
+  2.0,
+  8.0
+ ],
+ "result": [
+  33.0,
+  4.12,
+  27.0,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (ceramic pieces)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M36 34 h48 l-6 52 a8 8 0 0 1-8 7 H50 a8 8 0 0 1-8-7 Z M84 46 h8 a10 10 0 0 1 0 20 h-9 M30 106 h60\" fill=\"none\" stroke=\"#9bf6ff\" stroke-width=\"6\" stroke-linejoin=\"round\"/></svg>"
+}
